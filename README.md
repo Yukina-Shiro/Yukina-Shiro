@@ -8,7 +8,7 @@ Hi, I'm **Enora**, a 21-years-old student from France, currently studying **Comp
 -  I’m currently learning React, UI/UX Design and Japanese
 -  **How to reach me** : www.linkedin.com/in/enora-saunier
 -  **Pronouns** : she/her
--  **Programming** : Developing in Java, Python, C#, PHP, C, Javascript, HTML/CSS, javaFX, SQL
+-  **Programming** : Developing in Java, Python, C#, PHP, C, Javascript, HTML/CSS, SQL, Cypher
 
 ## #30NitesOfCode:
   [Check out my progress!](https://www.codedex.io/@YukinaShiro/30-nites-of-code)  
